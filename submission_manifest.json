@@ -1,0 +1,22 @@
+{
+  "manifest_version": "submission_manifest.v1",
+  "repo_layout_rules": {
+    "manifest_path": "submission_manifest.json",
+    "readme_path": "README.md",
+    "artifacts_dir": "artifacts",
+    "artifact_extension": ".zip"
+  },
+  "artifacts": [
+    {
+      "family_id": "cf_interceptor",
+      "interface_version": "model_graph.v1",
+      "artifact_path": "artifacts/cf_interceptor/model_graph.zip",
+      "sha256": "65bdfa131d43da138335f9529bef63ee2cd4e76ea84c0e7dd6da44d6f916c486",
+      "size_bytes": 253327,
+      "metadata": {
+        "packaged_with": "swarm_cli",
+        "source_dir_name": "model_graph"
+      }
+    }
+  ]
+}
